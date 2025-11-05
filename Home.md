@@ -48,45 +48,22 @@ DevOps complements the Agile methodology, several aspects of DevOps come from th
 * Increased Collaboration: CI/CD fosters collaboration between development and operations teams, leading to better communication and coordination.
 
 ### Common CI/CD Tools
-
 There are various tools available for implementing CI/CD pipelines. Some popular ones include:
 * Jenkins: An open-source automation server that can handle CI and CD tasks.
 * GitLab: A web-based DevOps lifecycle tool that provides a Git repository manager, CI/CD pipeline, and more.
-
 * CircleCI: A continuous integration and delivery platform that automates the build, test, and deployment process.
+* Travis CI: A continuous integration service used to build and test software projects hosted on GitHub.
 
-* Travis CI: A continuous integration service used to build and test software projects hosted on GitHub
 <p align="center">
   <img src="https://www.mindbowser.com/wp-content/uploads/2023/10/Top-20-CICD-tools-you-should-consider-1-1024x916.jpg" alt="CICD tools" width="720">
   <br>
-  <em>Figure 1: 20 Top CI/CD Tools </em>
+  <em>Top 20 CI/CD Tools </em>
 </p>
 
-
-> In conclusion, CI/CD is a crucial practice in modern software development that helps in automating and streamlining the integration, testing, and deployment processes. By adopting CI/CD, organizations can achieve faster release cycles, improved software quality, and increased collaboration between development and operations teams.
-
-
-
-## What is GitHub and GitHub Actions ?
-> The foundation of modern collaborative and automated software development
-#### GitHub: The developer collaboration platform
-> GitHub is a cloud-based platform for hosting and managing code repositories using Git, enabling version control, collaboration, and open-source innovation.
-#### GitHub Actions: Built-in automation engine
-> GitHub Actions is a CI/CD (Continuous Integration and Continuous Deployment) platform that automates workflows in response to events in a repository.
-> It allows developers to build, test, and deploy code automatically.
-
-<p align="center">
-  <img src="https://miro.medium.com/v2/1*8Agtv-SaM-zw_GLzPI7p5w.png" alt="GitHub Workflow" width="720">
-  <br>
-  <em>Figure 2: GitHub Actions Workflow </em>
-</p>
-
+In conclusion, CI/CD is a crucial practice in modern software development that helps in automating and streamlining the integration, testing, and deployment processes. By adopting CI/CD, organizations can achieve faster release cycles, improved software quality, and increased collaboration between development and operations teams.
 
 # References in this page:
 * Content generated with [Microsoft Copilot](https://copilot.microsoft.com/)
-* DevOps Cycle: [aithietke.com](https://aithietke.com/devops-la-gi-cung-hoc-devops-voi-minh-nhe-devops-101/)
-* [CI CD Platforms](https://www.slideshare.net/slideshow/introduction-to-github-actions-145921786/145921786)
-* [20 Top CI/CD Tools](https://www.mindbowser.com/ci-cd-pipeline-tools/)
-
-
-* Figure 2: [medium.com](https://medium.com/better-programming/github-actions-in-action-3b10083cc700)
+* Figure-DevOps Cycle: [aithietke.com](https://aithietke.com/devops-la-gi-cung-hoc-devops-voi-minh-nhe-devops-101/)
+* Figure-Common CI CD Platforms [slideshare.net](https://www.slideshare.net/slideshow/introduction-to-github-actions-145921786/145921786)
+* Figure-Top 20 CI/CD Tools: [mindbowser.com](https://www.mindbowser.com/ci-cd-pipeline-tools/)
