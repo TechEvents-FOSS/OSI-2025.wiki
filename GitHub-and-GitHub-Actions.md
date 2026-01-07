@@ -15,3 +15,5 @@
 # References in this page:
 * Content generated with [Microsoft Copilot](https://copilot.microsoft.com/)
 * Figure-GitHub Actions Workflow: [medium.com](https://medium.com/better-programming/github-actions-in-action-3b10083cc700)
+
+# [« Previous Page](https://github.com/TechEvents-FOSS/OSI-2025/wiki) | [Next Page »](https://github.com/TechEvents-FOSS/OSI-2025/wiki/Setting-up-GitHub-workflow-on-your-repository)
