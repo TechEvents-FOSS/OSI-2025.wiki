@@ -68,4 +68,4 @@ In conclusion, CI/CD is a crucial practice in modern software development that h
 * Figure-Common CI CD Platforms [slideshare.net](https://www.slideshare.net/slideshow/introduction-to-github-actions-145921786/145921786)
 * Figure-Top 20 CI/CD Tools: [mindbowser.com](https://www.mindbowser.com/ci-cd-pipeline-tools/)
 
-# [Next](https://github.com/TechEvents-FOSS/OSI-2025/wiki/GitHub-and-GitHub-Actions)
+# [Next Page »](https://github.com/TechEvents-FOSS/OSI-2025/wiki/GitHub-and-GitHub-Actions)
