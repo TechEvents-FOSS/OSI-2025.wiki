@@ -118,3 +118,8 @@ int main()
 
 
 * The build and run commands can be replaced with Makefile commands to setup the build actions for projects with Makefiles
+
+# References in this page:
+* [Github repo: MiniProject_Template](https://github.com/stepin654321/MiniProject_Template/blob/master/GitHub_Workflow.md)
+
+# [« Previous Page](https://github.com/TechEvents-FOSS/OSI-2025/wiki/GitHub-and-GitHub-Actions) | [Home Page »](https://github.com/TechEvents-FOSS/OSI-2025/wiki)
