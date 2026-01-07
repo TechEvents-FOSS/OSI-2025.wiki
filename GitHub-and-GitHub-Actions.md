@@ -6,14 +6,12 @@
 > It allows developers to build, test, and deploy code automatically.
 
 <p align="center">
-  <img src="https://miro.medium.com/v2/1*8Agtv-SaM-zw_GLzPI7p5w.png" alt="GitHub Workflow" width="720">
+  <img src="https://github.com/user-attachments/assets/ae0098cd-3d09-4bf1-b748-ca5dd5d5bbe7" width="720">
   <br>
   <em>GitHub Actions Workflow </em>
 </p>
 
-
 # References in this page:
 * Content generated with [Microsoft Copilot](https://copilot.microsoft.com/)
-* Figure-GitHub Actions Workflow: [medium.com](https://medium.com/better-programming/github-actions-in-action-3b10083cc700)
 
 # [« Previous Page](https://github.com/TechEvents-FOSS/OSI-2025/wiki) | [Next Page »](https://github.com/TechEvents-FOSS/OSI-2025/wiki/Setting-up-GitHub-workflow-on-your-repository)
